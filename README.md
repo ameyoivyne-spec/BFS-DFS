@@ -5,8 +5,8 @@
 This project implements two graph traversal algorithms: Breadth-First Search (BFS) and Depth-First Search (DFS), using C++.
 
 The project consists of:
-- `algorithms.md` – Contains the pseudocode for BFS, DFS and disconnected graph traversal.
-- `main.cpp` – Contains the C++ implementation of both algorithms.
+- `algorithmBFS&DFS.md` – Contains the pseudocode for BFS, DFS and disconnected graph traversal.
+- `BFS&DFS.cpp` – Contains the C++ implementation of both algorithms.
 
 ## 2. Algorithm Explanation
 
